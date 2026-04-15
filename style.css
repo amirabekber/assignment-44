@@ -1,0 +1,174 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #fff7f9;
+    margin: 0;
+    padding: 0;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+.custom-navbar {
+    background: #2b1b1f;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+.hero {
+    background: linear-gradient(135deg, #ff8fab, #ffd6e0);
+    color: #2b1b1f;
+    text-align: center;
+    padding: 90px 20px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    font-weight: bold;
+}
+
+.hero p {
+    font-size: 18px;
+    opacity: 0.9;
+}
+
+/* BUTTON */
+.hero .btn {
+    background: #ffffff;
+    border: none;
+    color: #2b1b1f;
+    border-radius: 30px;
+    font-weight: 500;
+}
+
+.hero .btn:hover {
+    background: #ffe3ec;
+}
+
+/* =========================
+   SECTION TITLE
+========================= */
+.section-title {
+    margin-bottom: 20px;
+}
+
+.section-title h3 {
+    font-weight: bold;
+}
+
+/* =========================
+   PROJECT CARDS
+========================= */
+.project-card {
+    border: none;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(255, 143, 171, 0.25);
+    transition: 0.3s;
+    background: #ffffff;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+}
+
+/* ICONS */
+.icon {
+    font-size: 22px;
+    margin-bottom: 10px;
+    color: #ff5c8a;
+}
+
+/* =========================
+   PROFILE CARD
+========================= */
+.profile-card {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(255, 143, 171, 0.2);
+}
+
+/* SOCIALS */
+.socials a {
+    font-size: 22px;
+    margin-right: 12px;
+    color: #2b1b1f;
+    transition: 0.3s;
+}
+
+.socials a:hover {
+    color: #ff5c8a;
+    transform: scale(1.2);
+}
+
+/* =========================
+   FOOTER
+========================= */
+.footer {
+    text-align: center;
+    padding: 15px;
+    background: #2b1b1f;
+    color: #fff;
+    margin-top: 40px;
+}
+
+/* =========================
+   TASK 1 - BOX LAYOUT
+========================= */
+
+.container-custom {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    padding: 20px;
+}
+
+.box {
+    flex: 1;
+    padding: 20px;
+    background: pink;
+    text-align: center;
+    border-radius: 10px;
+}
+
+/* =========================
+   MEDIA QUERIES
+========================= */
+
+/* Tablet */
+@media (max-width: 1024px) {
+    .hero h1 {
+        font-size: 34px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .profile-card {
+        display: none;
+    }
+
+    .container-custom {
+        flex-direction: column !important;
+    }
+
+    .box {
+        font-size: 14px;
+    }
+}
+
+/* Small mobile */
+@media (max-width: 480px) {
+    .hero h1 {
+        font-size: 24px;
+    }
+
+    .box {
+        font-size: 12px;
+    }
+}
